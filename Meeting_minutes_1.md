@@ -1,5 +1,5 @@
 **Date/Location:** 26-Nov-2020 on Google Meet<br>
-**Attendees:** Md.Sayem Mahmud(SM), Nur Ur Rahman(NR), Farah Tasnur Meem(FM).<br>
+**Attendances:** Md.Sayem Mahmud(SM), Nur Ur Rahman(NR), Farah Tasnur Meem(FM).<br>
 **Start Time:** 7.00pm.<br>
 **End Time:** 8.30pm.<br>
 
