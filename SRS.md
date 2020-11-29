@@ -109,8 +109,8 @@ Admin Panel: I am the admin of this website. <br>
 I have the full control of the site. I want to connect provider and customers and
 Maintain their activity through this site.  <br>
 ## Confirmation/Acceptance: <br>
-•Admin can see his/her own profile.
- •Admin can see anyone’s profile info.
+•Admin can see his/her own profile.<br>
+ •Admin can see anyone’s profile info.<br>
  •Admin are fixed by the authorities with a user mail and password they can
  Manage the whole website. <br>
 ## 2.3.2 Shop Owner: <br>
@@ -142,7 +142,8 @@ easily from available grocery store in my area. I want to log out thereby.
 4. Customers can see which orders are running and which are received5
 5. Customers can give orders from their available grocery store in their area by using
 the provided shop code.
-6. Customers can log out. <br>
+6.Customers can find nearer shop by searching through their area name. 
+7. Customers can log out. <br>
 
 ## 2.4 Operating Environment
 Operating environment for the online grocery shopping is listed below:
