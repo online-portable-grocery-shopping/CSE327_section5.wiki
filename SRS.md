@@ -117,12 +117,12 @@ Maintain their activity through this site.  <br>
 **Confirmation/Acceptance criteria:** After signing up as provider with an unique email, I can see their shop personal information and easily update it daily .Through having correct password confirmation I can update all thing like location, password & grocery products with price.<br><br>
 
 5.**As a User** I am a small portable grocery shop owner.<br>
-**I want** to see my shop’s current order request <br>
+**I want** to see my shop’s current order request. <br>
 **So that,** I can accept & cancel the request.<br><br>
 **Confirmation/Acceptance criteria:** After signing up as provider with my email, I can see my all current order requests .If I confirm or cancel the request customer will get a notification.<br><br>
 
 6.**As a User** portable grocery shop owner.<br>
-**I want** to see my all order done list & customer's bio/reviews.
+**I want** to see my all order done list & customer's bio/reviews.<br>
 **So that,** I can always be updated about my order and customer's status <br><br>
 **Confirmation/Acceptance criteria:** After signing up as provider with a unique email, I can see my all current order done list & customer related data before delivery.<br><br>
 
