@@ -111,13 +111,13 @@ Maintain their activity through this site.  <br>
  •Admin are fixed by the authorities with a user mail and password they can
  Manage the whole website. <br>
 
-4.**As a User**I am a small portable grocery shop owner.<br>
-**I want**to see my shop personal info and update my shop information. <br>
+4.**As a User** I am a small portable grocery shop owner.<br>
+**I want** to see my shop personal info and update my shop information. <br>
  **so that,**I can be updated always to my customer. <br>
 **Confirmation/Acceptance criteria:** After signing up as provider with an unique email, I can see their shop personal information and easily update it daily .Through having correct password confirmation I can update all thing like location, password & grocery products with price.<br>
 
-5.**As a User**I am a small portable grocery shop owner.<br>
-**I want**to see my shop’s current order request and can accept & cancel the request.<br>
+5.**As a User** I am a small portable grocery shop owner.<br>
+**I want** to see my shop’s current order request and can accept & cancel the request.<br>
 **Confirmation/Acceptance criteria:** After signing up as provider with my email, I can see my all current order requests .If I confirm or cancel the request customer will get a notification.<br>
 
 6.**As a User** portable grocery shop owner.<br>
