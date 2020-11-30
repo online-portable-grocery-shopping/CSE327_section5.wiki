@@ -172,20 +172,20 @@ username. The registration information is stored on the database and in future t
 by providing email and password.
 ## Confirmation
 There should be a few confirmation or pop up notification in the page. For example,
-Success – registered account and refer to login page.
-• Registration completed successfully.
-Failure – display message:
-• “Email address in wrong format”
-• “Your passwords did not match, please try again”
-• "Please give your email first"
-• "You did not submit your password"
-• "You should choose your username”
+**Success –** registered account and refer to login page.<br>
+• Registration completed successfully.<br>
+**Failure –** display message:<br>
+• “Email address in wrong format”.<br>
+• “Your passwords did not match, please try again”.<br>
+• "Please give your email first".<br>
+• "You did not submit your password".<br>
+• "You should choose your username”.<br>
  “This user name is already exists ” <br>
 
 ## 3.1.2 Shop Registration & Shop Page
 The shop owner will have to register as user first, the user registration procedure in shown above and can
 get access after within some seconds by adimin. Once the user registration is done and logged in to the
-system then the shop will automatically registered including name .
+system then the shop will automatically registered including name .<br>
 ## Requirements & Description
 The user must provide his shop’s name, address, contact number and category of products that can be
 purchased from the shop. Moreover, the shop owner should provide shop license for security purposes.
@@ -196,7 +196,7 @@ edited and removed any time by the shop owner. Stock updates will have to be giv
 regularly. Once a product stock finishes, the system will automatically show in the window the product is
 stocked out to the customer. The shop page will view shop details and products to the customer. When the
 shop owner will log in the shop page will show edit information, add product, edit product and remove
-product in his dashboard panel.
+product in his dashboard panel.<br>
 ## 3.1.3 Product CRUD
 <b> Description </b>
 Enabling the shop owners to add product to the platform is an essential function of the software. While
@@ -213,22 +213,20 @@ review after shopping.
 Customer can search nearer shop through searching with location then can get all the information of the
 shop.
 ## 3.1.6 Product Update
-<b> Description </b>
-Shop owner can update his information including product stock with price at any time.
-<b>Operations</b>
-• Add Product
-• Remove Product
-• Update Quantity
+ **Description**Shop owner can update his information including product stock with price at any time.
+**Operations**<br>
+• Add Product<br>
+• Remove Product<br>
+• Update Quantity.<br>
 ## 3.1.7 Customer Verification
-<b> Description <b>
-When to register as customer first, the customer register and can get access after within some seconds by
+ **Description** When to register as customer first, the customer register and can get access after within some seconds by
 admin. Whenever any transaction is going to take place involving this website, the shop owners must
-verify the customer. If the customer is not verified, there can be fraud usage.
-Operation
+verify the customer. If the customer is not verified, there can be fraud usage.<br>
+**Operation**<br>
 The shop owner will search for the customer profile. After finding them profile, the shop owner will send
 a verification email or number to the customers contact number or email. As soon as the customer is
-verified, the transaction can be completed.
-Stimulus/Response Sequences
+verified, the transaction can be completed.<br>
+**Stimulus/Response Sequences**<br>
 Both user customer/shop owner can get the order running, order done of their profile at a time and get the
 response instant. <br>
 ## 3.1.8 Admin View
