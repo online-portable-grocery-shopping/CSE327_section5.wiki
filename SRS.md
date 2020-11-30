@@ -130,7 +130,7 @@ Maintain their activity through this site.  <br>
 **So that,** I can be able to buy or sell products.<br><br>
 <b>Confirmation/Acceptance criteria:</b> In order to sign up ,I require to have an email address, first name , last name, contact number and then password then after getting verification confirmation from administrative my sign up process will be completed.<br><br>
 
-8.**As a User** I am a customer. </b>
+8.**As a User** I am a customer. <br>
   **I want** to search nearer shops.<br>
   **So that,** I can get my product as soon as possible.<br><br>
 <b>Confirmation/Acceptance criteria:</b> After signing up as customer with my email, in the search shop menu, I am able to find the shop available in my area. Here I can see all information’s of that shop. <br><br>
