@@ -18,17 +18,14 @@ Group- 10 <br>
 1.2 Intended Audience …………………………………………………………………………………………………2  <br>
 1.3 Intended Use ………………………………………………………………………………………………………………2 <br>
 1.4 Product ……………………………………………………………………………………………………………………………2 <br>
-2 Overall Description 3 <br>
+2 Overall Description<br>
  2.1 User Classes and Characteristics ………………………………………………………3 <br>
 2.2 User Needs ……………………………………………………………………………………………………………………3 <br>
 2.3 User Stories ………………………………………………………………………………………………………………4 <br>
- 2.3.1 Admin………………………………………………………………………………………………………………………..4 <br>
- 2.3.2 Owner…....………………………………………………………………………………………………………………4  <br>
- 2.3.3 Customers ………………………………………………………………………………………………………………4  <br>
 2.4 Operating Environment ………………………………………………………………………………………4  <br>
 2.5 Constraints …………………………………………………………………………………………………………………4  <br>
 2.6 Assumptions …………………………………………………………………………………………………………………4  <br>
-3 Requirements                                               5  <br>
+3 Requirements                                                <br>
 3.1 Functional Requirements …………………………………………………………………………………5 <br>
 3.1.1 User Registration: …………………………………………………………………………………………5  <br>
 3.1.2 Shop Registration & Shop Page ……………………………………………………………5  <br>
@@ -113,21 +110,20 @@ Maintain their activity through this site.  <br>
  •Admin can see anyone’s profile info.<br>
  •Admin are fixed by the authorities with a user mail and password they can
  Manage the whole website. <br>
-## 2.3.2 Shop Owner: <br>
-## User Story <br>
-I am a small portable grocery shop owner who wants to sell grocery products. <br>
-## As a user: <br>
-I want to log in with personal email and to serve regular goods to nearer area customer.The
-products will be served on reasonable price within short time carrying by portable van. <br>
-Confirmation/Acceptance criteria: <br>
-1. Shop owner can sign up and get access to log in with their email and password.
-2. Shop owners can get access to see their personal information.
-3. Shop owners can update his information and stock daily after having correct password
-confirmation. 
-4. Shop owners can get payment through payment method
-5. Shop owners can get a view of his delivery done and running list with reviews.
-6. Shop owners can get a view of customer’s bio before delivery.
-7. Shop owners can log out.
+
+4.**As a User**I am a small portable grocery shop owner.<br>
+**I want**to see my shop personal info and update my shop information. <br>
+ **so that,**I can be updated always to my customer. <br>
+**Confirmation/Acceptance criteria:** After signing up as provider with an unique email, I can see their shop personal information and easily update it daily .Through having correct password confirmation I can update all thing like location, password & grocery products with price.<br>
+
+5.**As a User**I am a small portable grocery shop owner.<br>
+**I want**to see my shop’s current order request and can accept & cancel the request.<br>
+**Confirmation/Acceptance criteria:** After signing up as provider with my email, I can see my all current order requests .If I confirm or cancel the request customer will get a notification.<br>
+
+6.**As a User** portable grocery shop owner.<br>
+**I want** to see my all order done list & customer's bio/reviews.<br>
+**Confirmation/Acceptance criteria:** After signing up as provider with a unique email, I can see my all current order done list with all order & customer related data before delivery.<br>
+
 ## 2.3.3: As a Customer
 ## User story <br>
 <b> Customer: </b> I am a customer. I want to do some online grocery shopping. 
