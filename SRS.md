@@ -142,11 +142,11 @@ the provided shop code.
 7. Customers can log out. <br>
 
 ## 2.4 Operating Environment
-Operating environment for the online grocery shopping is listed below:
-• Distributed database: MySQL
-• Operating system: Windows/ Linux/ MAC
-• Back-end: Php
-• Front-end: HTML, CSS, JavaScript
+Operating environment for the online grocery shopping is listed below:<br>
+• Distributed database: MySQL.<br>
+• Operating system: Windows/ Linux/ MAC.<br>
+• Back-end: Php.<br>
+• Front-end: HTML, CSS, JavaScript.<br>
 ## 2.5 Constraints:
 The user needs to log in/resister first with an personal email and password of their own.A
 computer or a smart phone device will be needed to access the site.
