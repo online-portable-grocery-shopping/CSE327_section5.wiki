@@ -124,7 +124,7 @@ Maintain their activity through this site.  <br>
 **I want** to see my all order done list & customer's bio/reviews.<br><br>
 **Confirmation/Acceptance criteria:** After signing up as provider with a unique email, I can see my all current order done list with all order & customer related data before delivery.<br><br>
 
-## 2.3.3  User story: 
+## 2.3.3  User story: Customer
 <b>7.As a User I might be a customer or a provider.</b> <br>
 I want to sign up on the website.
 So that, I can be able to buy or sell products.<br><br>
