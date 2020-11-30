@@ -127,17 +127,18 @@ Maintain their activity through this site.  <br>
 <b>7.As a User I might be a customer or a provider.</b> <br>
 I want to sign up on the website.
 So that, I can be able to buy or sell products.<br>
-<b>Confirmation/Acceptance criteria:</b> In order to sign up ,I require to have an email address, first name , last name, contact number and then password then after getting verification confirmation from administrative my sign up process will be completed.
+<b>Confirmation/Acceptance criteria:</b> In order to sign up ,I require to have an email address, first name , last name, contact number and then password then after getting verification confirmation from administrative my sign up process will be completed.<br><br>
 
 <b> 8. As a User I am a customer. </b>
    I want to search nearer shops.
    So that, I can get my product as soon as possible.<br>
-<b>Confirmation/Acceptance criteria:</b> After signing up as customer with my email, in the search shop menu, I am able to find the shop available in my area. Here I can see all information’s of that shop. 
+<b>Confirmation/Acceptance criteria:</b> After signing up as customer with my email, in the search shop menu, I am able to find the shop available in my area. Here I can see all information’s of that shop. <br><br>
 
 <b> 9. As a User I am a customer.<b> <br>
    I want to give order and reviews.
    So that, I can give order necessary goods and give my reviews on service.<br>
- <b> Confirmation/Acceptance criteria:</b> After signing up as provider with a unique email, I can see my nearer shop. By shop id I can order products then after receiving order I can give review
+ <b> Confirmation/Acceptance criteria:</b> 
+After signing up as provider with a unique email, I can see my nearer shop. By shop id I can order products then after receiving order I can give review.<br><br>
 
 ## 2.4 Operating Environment
 Operating environment for the online grocery shopping is listed below:<br>
