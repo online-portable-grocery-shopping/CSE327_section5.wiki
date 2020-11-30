@@ -123,20 +123,21 @@ Maintain their activity through this site.  <br>
 6.**As a User** portable grocery shop owner.<br>
 **I want** to see my all order done list & customer's bio/reviews.<br><br>
 **Confirmation/Acceptance criteria:** After signing up as provider with a unique email, I can see my all current order done list with all order & customer related data before delivery.<br><br>
+
 # User Story 2.3.3: 
 <b>7.As a User I might be a customer or a provider.</b> <br>
 I want to sign up on the website.
-So that, I can be able to buy or sell products.<br>
+So that, I can be able to buy or sell products.<br><br>
 <b>Confirmation/Acceptance criteria:</b> In order to sign up ,I require to have an email address, first name , last name, contact number and then password then after getting verification confirmation from administrative my sign up process will be completed.<br><br>
 
-<b> 8. As a User I am a customer. </b>
+8.<b> As a User I am a customer. </b>
    I want to search nearer shops.
-   So that, I can get my product as soon as possible.<br>
+   So that, I can get my product as soon as possible.<br><br>
 <b>Confirmation/Acceptance criteria:</b> After signing up as customer with my email, in the search shop menu, I am able to find the shop available in my area. Here I can see all information’s of that shop. <br><br>
 
-<b> 9. As a User I am a customer.<b> <br>
+ 9.<b> As a User I am a customer.</b> <br>
    I want to give order and reviews.
-   So that, I can give order necessary goods and give my reviews on service.<br>
+   So that, I can give order necessary goods and give my reviews on service.<br><br>
  <b> Confirmation/Acceptance criteria:</b> 
 After signing up as provider with a unique email, I can see my nearer shop. By shop id I can order products then after receiving order I can give review.<br><br>
 
