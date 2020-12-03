@@ -102,7 +102,7 @@ info. Logout: Customer can log out.
 ## 2.3.1: As an Admin <br>
 ## User story <br>
 Admin Panel: I am the admin of this website. <br>
-## As a user: <br>
+1.## As a user: <br>
 I have the full control of the site. I want to connect provider and customers and
 Maintain their activity through this site.  <br>
 ## Confirmation/Acceptance: <br>
@@ -110,6 +110,16 @@ Maintain their activity through this site.  <br>
  •Admin can see anyone’s profile info.<br>
  •Admin are fixed by the authorities with a user mail and password they can
  Manage the whole website. <br>
+2. **As an Admin** I can access the registration of this website. <br>
+## Confirmation/Acceptance: <br>
+ .Admin can see all the sign up users information in details. <br>
+ .Admin can see of that user’s information 
+ in details and on ( submit bar) by giving registration request user id number , 
+ admin can accept the users member ship request.<br>
+
+3.**As an Admin** I will  add customer/seller payment method.
+
+
 
 4.**As a User** I am a small portable grocery shop owner.<br>
 **I want** to see my shop personal info and update my shop information. <br>
