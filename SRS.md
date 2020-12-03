@@ -118,7 +118,8 @@ Maintain their activity through this site.  <br>
  admin can accept the users member ship request.<br>
 
 3.**As an Admin** I will  add customer/seller payment method.
-
+## Confirmation/Acceptance: <br>
+.After adding product on cart Customer can pay money through Bkash or Visa card which will be added on order details later.<br>
 
 
 4.**As a User** I am a small portable grocery shop owner.<br>
