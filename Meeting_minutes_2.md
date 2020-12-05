@@ -1,10 +1,10 @@
 # Meeting minutes_2 
-Date/Location: 13-Aug-2020, <br>
+Date: 5-december-2020, <br>
 Discord Attendees: Farah Tasnur Meem(FM),Nur Ur Rahman(NR),Sayeem mahmud(SM)<br>
  Start Time: 11:00 PM <br>
 End Time: 12:00 PM <br>
 ## Decisions
-•	Php standard format for coding will be used as Coding standard for the project.(sample format is uploaded in slack and GitHub Wiki)
+•	Php standard format for coding will be used as Coding standard for the project.(sample format is uploaded in slack and GitHub Wiki) <br>
 •	Documentation tool “Phpdocumentation” is selected for the project.
 ## Actions
 •	Complete Use case diagram. <br>
