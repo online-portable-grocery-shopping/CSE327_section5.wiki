@@ -1,14 +1,15 @@
-# Meeting minutes_2
+# Meeting minutes_2 
 Date/Location: 13-Aug-2020, <br>
-Discord Attendees: Farah Tasnur Meem(FM),Nur Ur Rahman(NR),Sayeem mahmud(SM)Alam (MS) <br>
- Start Time: 8.00pm End Time: 8.45pm <br>
+Discord Attendees: Farah Tasnur Meem(FM),Nur Ur Rahman(NR),Sayeem mahmud(SM)<br>
+ Start Time: 11:00 PM <br>
+End Time: 12:00 PM <br>
 ## Decisions
 •	Php standard format for coding will be used as Coding standard for the project.(sample format is uploaded in slack and GitHub Wiki)
 •	Documentation tool “Phpdocumentation” is selected for the project.
 ## Actions
-•	Complete Use case diagram.
-•	Complete Use case details.
-•	Complete UI draft for each function.
+•	Complete Use case diagram. <br>
+•	Complete Use case details. <br>
+•	Complete UI draft for each function. <br>
 <!DOCTYPE html>
 <html>
 <body>
