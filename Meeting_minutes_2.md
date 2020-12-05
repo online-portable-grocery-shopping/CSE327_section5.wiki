@@ -31,7 +31,7 @@ End Time: 12:00 PM <br>
   </tr>
   <tr>
     <td>Create a  draft Ul for “Sign up Page “ use case</td>
-    <td>FM</td>
+    <td>NR</td>
     <td>16-12-2020</td>
   </tr>
   <tr>
@@ -39,9 +39,14 @@ End Time: 12:00 PM <br>
     <td>FM</td>
     <td>16-12-2020</td>
   </tr>
-<tr>
+  <tr>
     <td>Create a  draft Ul for “Customer Page” use case </td>
-    <td>FM</td>
+    <td>SM</td>
+    <td>16-12-2020</td>
+  </tr>
+<tr>
+  <td>Create a  draft Ul for “Seller Page” use case </td>
+    <td>SM</td>
     <td>16-12-2020</td>
   </tr>
   <tr>
@@ -49,21 +54,18 @@ End Time: 12:00 PM <br>
     <td>NR</td>
     <td>16-12-2020</td>
   </tr>
+  <tr>
     <td>Create a  draft Ul for “Search shops” use case </td>
     <td>NR</td>
     <td>16-12-2020</td>
   </tr>
   <tr>
     <td>Create a drafts Ul for “Running order”use case</td>
-    <td>SM</td>
-    <td>16-12-2020</td>
-  </tr>
-<td>Create a  draft Ul for “Done order” use case </td>
-    <td>SM</td>
+    <td>FM</td>
     <td>16-12-2020</td>
   </tr>
   <tr>
-    <td>Create a drafts Ul for “Update order”use case</td>
+    <td>Create a drafts Ul for “Update profile”use case</td>
     <td>SM</td>
     <td>16-12-2020</td>
   </tr>
