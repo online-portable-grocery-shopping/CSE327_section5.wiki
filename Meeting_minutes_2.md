@@ -1,5 +1,5 @@
 # Meeting minutes_2 
-Date: 5-december-2020, <br>
+Date\location: 5-december-2020 on google meet <br>
 Discord Attendees: Farah Tasnur Meem(FM),Nur Ur Rahman(NR),Sayeem mahmud(SM)<br>
  Start Time: 11:00 PM <br>
 End Time: 12:00 PM <br>
