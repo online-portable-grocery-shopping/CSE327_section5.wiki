@@ -31,12 +31,12 @@ End Time: 12:00 PM <br>
   </tr>
   <tr>
     <td>Create a  draft Ul for “Sign up Page “ use case</td>
-    <td>FM</td>
+    <td>NR</td>
     <td>16-12-2020</td>
   </tr>
   <tr>
     <td>Create a drafts Ul for “Home Page” use case</td>
-    <td>SM</td>
+    <td>NR</td>
     <td>16-12-2020</td>
   </tr>
 <tr>
