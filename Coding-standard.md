@@ -6,20 +6,20 @@
 •	Your peer programmers have to understand the code you produce. A coding standard acts as the blueprint for all the team to decipher the code. <br>
 •	Simplicity and clarity achieved by consistent coding saves you from common mistakes. <br>
  ## Guidelines for coding standards:
-****Closing PHP Tag: <br>
+<b>Closing PHP Tag:</b> <br>
 •Files containing only php code should always omit the closing PHP tag(?>).This prevents many of the elusive white screens of death. <br>
-****File Naming Conventions: <br>
+<b>File Naming Conventions:</b> <br>
 •Al file names must be all lower case. No exceptions. <br>
-****Class name: <br>
+<b>Class name: <br> </b>
 •Class names should use underscores to separate words, and each word in the class name should begin with a capital letter. <br>
-  ****For example: <br>
+  For example: <br>
 __Class User_customer <br>
 __{ <br>
 __} <br>
 ## Methods Name:
 •	like class names.method names should use underscores to separate words. <br>
 •	Method names should be all lower case. <br>
-****For example: <br>
+<b>For example: <br> </b>
 __Class user_Admin <br>
 __{ <br>
 Public function get_data($name,$data)
