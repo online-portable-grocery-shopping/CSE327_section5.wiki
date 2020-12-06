@@ -99,18 +99,18 @@ be shown. Order running: Till now running order will be shown once the order has
 automatically the order will be shift on received order. Update Info: Customer can update his/her
 info. Logout: Customer can log out.
 # 2.3 User Stories: 
-1.**As a user:** I have the full control of the site <br>
-  **I want** to connect provider and customers <br>
-  **So that,** Maintain their activity through this site.  <br>
+1.**As a user:** I am an admin <br>
+  **I want** to connect provider and customers. <br>
+  **So that,** maintain their activity through this site.  <br>
   **Confirmation/Acceptance:** <br>
   •Admin can see his/her own profile.<br>
   •Admin can see anyone’s profile info.<br>
   •Admin are fixed by the authorities with a user mail and password they can
   Manage the whole website. <br>
 
-2.**As an user** I am an administrative
+2.**As an user** I am an administrative. <br>
   **I want** to access the registration acceptability process of this website. <br>
-  **So that,** I can dd or delete user registration <br>
+  **So that,** I can dd or delete user registration. <br>
   **Confirmation/Acceptance:** <br>
   .Admin can see all the sign up users information in details. <br>
   .Admin can see of that user’s information 
