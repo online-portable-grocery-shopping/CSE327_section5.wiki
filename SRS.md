@@ -108,7 +108,7 @@ info. Logout: Customer can log out.
   •Admin are fixed by the authorities with a user mail and password they can
   Manage the whole website. <br>
 
-2.**As an user** I am an administrative. <br>
+2.**As a user** I am an administrative. <br>
   **I want** to access the registration acceptability process of this website. <br>
   **So that,** I can dd or delete user registration. <br>
   **Confirmation/Acceptance:** <br>
@@ -117,45 +117,45 @@ info. Logout: Customer can log out.
   .in details and on ( submit bar) by giving registration request user id number , 
    admin can accept the users member ship request.<br>
 
-3.**As an user** I am an admin <br>
+3.**As a user** I am an admin <br>
   **I want** to get  add customer/seller payment method.<br>
   **So that,** user can get flexibility using this web.<br>
   **Confirmation/Acceptance:** <br>
   After adding product on cart Customer can pay money through Bkash or Visa card which will be added on order details later.<br>
 
 
-4.**As a User** I am a small portable grocery shop owner.<br>
+4.**As a user** I am a small portable grocery shop owner.<br>
   **I want** to see my shop personal info and update my shop information. <br>
   **So that,** I can be updated always to my customer. <br><br>
   **Confirmation/Acceptance criteria:** After signing up as provider with an unique email, I can see their shop personal information and easily update it 
   daily .Through having correct password confirmation I can update all thing like location, password & grocery products with price.<br><br>
 
-5.**As a User** I am a small portable grocery shop owner.<br>
+5.**As a user** I am a small portable grocery shop owner.<br>
   **I want** to see my shop’s current order request. <br>
   **So that,** I can accept & cancel the request.<br><br>
   **Confirmation/Acceptance criteria:** After signing up as provider with my email, I can see my all current order requests .If I confirm or cancel the 
   request customer will get a notification.<br><br>
 
-6.**As a User** portable grocery shop owner.<br>
+6.**As a user** portable grocery shop owner.<br>
   **I want** to see my all order done list & customer's bio/reviews.<br>
   **So that,** I can always be updated about my order and customer's status <br><br>
   **Confirmation/Acceptance criteria:** After signing up as provider with a unique email, I can see my all current order done list & customer related 
   data before delivery.<br><br>
 
 
-7.**As a User** I might be a customer or a provider. <br>
+7.**As a user** I might be a customer or a provider. <br>
   **I want** to sign up on the website.<br>
   **So that,** I can be able to buy or sell products.<br><br>
   <b>Confirmation/Acceptance criteria:</b> In order to sign up ,I require to have an email address, first name , last name, contact number and then 
   password then after getting verification confirmation from administrative my sign up process will be completed.<br><br>
 
-8.**As a User** I am a customer. <br>
+8.**As a user** I am a customer. <br>
   **I want** to search nearer shops.<br>
   **So that,** I can get my product as soon as possible.<br><br>
   <b>Confirmation/Acceptance criteria:</b> After signing up as customer with my email, in the search shop menu, I am able to find the shop available in 
   my area. Here I can see all information’s of that shop. <br><br>
 
-9.**As a User** I am a customer.<br>
+9.**As a user** I am a customer.<br>
   **I want** to give order and reviews.<br>
   **So that,** I can give order necessary goods and give my reviews on service.<br><br>
  <b> Confirmation/Acceptance criteria:</b> 
