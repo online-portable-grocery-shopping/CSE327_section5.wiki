@@ -17,7 +17,7 @@ If($arg==true) <br>
 {<br>
 ....//do something here<br>
 }<br>
-Elseif($arg===null)<br>
+Else($arg===null)<br>
 {<br>
 ....//do something else here <br>
 }<br>
