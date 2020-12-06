@@ -12,7 +12,7 @@
  For comments we will use  (/* */) format.<br>
 ## Indentation
 we will use 4 spaces and won't use any tab because different computers use different setting for tab.<br>
-Example:
+**Example:**<br>
 If($arg==true) <br>
 {<br>
 ....//do something here<br>
@@ -21,6 +21,10 @@ Else($arg===null)<br>
 {<br>
 ....//do something else here <br>
 }<br>
+## Spacing
+Place a space between operators, assigments ("=") and their operands.<br>
+**Example:**<br>
+$x = ($a + $b) * $c / $d + foo();<br>
 ## <b>File Naming Conventions:</b> <br>
 •All file names must be all lower case. No exceptions. <br>
 ## <b>Class name: <br> </b>
