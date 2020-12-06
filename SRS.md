@@ -100,61 +100,67 @@ automatically the order will be shift on received order. Update Info: Customer c
 info. Logout: Customer can log out.
 # 2.3 User Stories: 
 1.**As a user:** I have the full control of the site <br>
-**I want** to connect provider and customers <br>
-**So that,** Maintain their activity through this site.  <br>
- **Confirmation/Acceptance:** <br>
- •Admin can see his/her own profile.<br>
- •Admin can see anyone’s profile info.<br>
- •Admin are fixed by the authorities with a user mail and password they can
- Manage the whole website. <br>
+  **I want** to connect provider and customers <br>
+  **So that,** Maintain their activity through this site.  <br>
+  **Confirmation/Acceptance:** <br>
+  •Admin can see his/her own profile.<br>
+  •Admin can see anyone’s profile info.<br>
+  •Admin are fixed by the authorities with a user mail and password they can
+  Manage the whole website. <br>
 
-2. **As an user** I am an administrative
+2.**As an user** I am an administrative
   **I want** to access the registration acceptability process of this website. <br>
-    **So that,** I can dd or delete user registration <br>
-   **Confirmation/Acceptance:** <br>
-   .Admin can see all the sign up users information in details. <br>
-   .Admin can see of that user’s information 
-   .in details and on ( submit bar) by giving registration request user id number , 
+  **So that,** I can dd or delete user registration <br>
+  **Confirmation/Acceptance:** <br>
+  .Admin can see all the sign up users information in details. <br>
+  .Admin can see of that user’s information 
+  .in details and on ( submit bar) by giving registration request user id number , 
    admin can accept the users member ship request.<br>
 
 3.**As an user** I am an admin <br>
-   **I want** to get  add customer/seller payment method.<br>
-    **So that,** user can get flexibility using this web.<br>
- **Confirmation/Acceptance:** <br>
-   After adding product on cart Customer can pay money through Bkash or Visa card which will be added on order details later.<br>
+  **I want** to get  add customer/seller payment method.<br>
+  **So that,** user can get flexibility using this web.<br>
+  **Confirmation/Acceptance:** <br>
+  After adding product on cart Customer can pay money through Bkash or Visa card which will be added on order details later.<br>
 
 
 4.**As a User** I am a small portable grocery shop owner.<br>
-**I want** to see my shop personal info and update my shop information. <br>
-**So that,** I can be updated always to my customer. <br><br>
-**Confirmation/Acceptance criteria:** After signing up as provider with an unique email, I can see their shop personal information and easily update it daily .Through having correct password confirmation I can update all thing like location, password & grocery products with price.<br><br>
+  **I want** to see my shop personal info and update my shop information. <br>
+  **So that,** I can be updated always to my customer. <br><br>
+  **Confirmation/Acceptance criteria:** After signing up as provider with an unique email, I can see their shop personal information and easily update it 
+  daily .Through having correct password confirmation I can update all thing like location, password & grocery products with price.<br><br>
 
 5.**As a User** I am a small portable grocery shop owner.<br>
-**I want** to see my shop’s current order request. <br>
-**So that,** I can accept & cancel the request.<br><br>
-**Confirmation/Acceptance criteria:** After signing up as provider with my email, I can see my all current order requests .If I confirm or cancel the request customer will get a notification.<br><br>
+  **I want** to see my shop’s current order request. <br>
+  **So that,** I can accept & cancel the request.<br><br>
+  **Confirmation/Acceptance criteria:** After signing up as provider with my email, I can see my all current order requests .If I confirm or cancel the 
+  request customer will get a notification.<br><br>
 
 6.**As a User** portable grocery shop owner.<br>
-**I want** to see my all order done list & customer's bio/reviews.<br>
-**So that,** I can always be updated about my order and customer's status <br><br>
-**Confirmation/Acceptance criteria:** After signing up as provider with a unique email, I can see my all current order done list & customer related data before delivery.<br><br>
+  **I want** to see my all order done list & customer's bio/reviews.<br>
+  **So that,** I can always be updated about my order and customer's status <br><br>
+  **Confirmation/Acceptance criteria:** After signing up as provider with a unique email, I can see my all current order done list & customer related 
+  data before delivery.<br><br>
 
 
 7.**As a User** I might be a customer or a provider. <br>
-**I want** to sign up on the website.<br>
-**So that,** I can be able to buy or sell products.<br><br>
-<b>Confirmation/Acceptance criteria:</b> In order to sign up ,I require to have an email address, first name , last name, contact number and then password then after getting verification confirmation from administrative my sign up process will be completed.<br><br>
+  **I want** to sign up on the website.<br>
+  **So that,** I can be able to buy or sell products.<br><br>
+  <b>Confirmation/Acceptance criteria:</b> In order to sign up ,I require to have an email address, first name , last name, contact number and then 
+  password then after getting verification confirmation from administrative my sign up process will be completed.<br><br>
 
 8.**As a User** I am a customer. <br>
   **I want** to search nearer shops.<br>
   **So that,** I can get my product as soon as possible.<br><br>
-<b>Confirmation/Acceptance criteria:</b> After signing up as customer with my email, in the search shop menu, I am able to find the shop available in my area. Here I can see all information’s of that shop. <br><br>
+  <b>Confirmation/Acceptance criteria:</b> After signing up as customer with my email, in the search shop menu, I am able to find the shop available in 
+  my area. Here I can see all information’s of that shop. <br><br>
 
- 9.**As a User** I am a customer.<br>
-   **I want** to give order and reviews.<br>
-   **So that,** I can give order necessary goods and give my reviews on service.<br><br>
+9.**As a User** I am a customer.<br>
+  **I want** to give order and reviews.<br>
+  **So that,** I can give order necessary goods and give my reviews on service.<br><br>
  <b> Confirmation/Acceptance criteria:</b> 
-After signing up as provider with a unique email, I can see my nearer shop. By shop id I can order products then after receiving order I can give review.<br><br>
+ After signing up as provider with a unique email, I can see my nearer shop. By shop id I can order products then after receiving order I can give 
+ review.<br><br>
 
 ## 2.4 Operating Environment
 Operating environment for the online grocery shopping is listed below:<br>
