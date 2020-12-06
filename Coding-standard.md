@@ -10,6 +10,17 @@
 •Files containing only php code should always omit the closing PHP tag(?>).This prevents many of the elusive white screens of death. <br>
 ## Comments 
  For comments we will use  (/* */) format.<br>
+## Indentation
+we will use 4 spaces and won't use any tab because different computers use different setting for tab.<br>
+Example:
+If($arg==true) <br>
+{<br>
+....//do something here<br>
+}<br>
+Elseif($arg===null)<br>
+{<br>
+....//do something else here <br>
+}<br>
 ## <b>File Naming Conventions:</b> <br>
 •All file names must be all lower case. No exceptions. <br>
 ## <b>Class name: <br> </b>
