@@ -13,56 +13,56 @@
 <b>Class name: <br> </b>
 •Class names should use underscores to separate words, and each word in the class name should begin with a capital letter. <br>
   For example: <br>
-__Class User_customer <br>
-__{ <br>
-__} <br>
+Class User_customer <br>
+{ <br>
+} <br>
 ## Methods Name:
 •	like class names.method names should use underscores to separate words. <br>
 •	Method names should be all lower case. <br>
 <b>For example: <br> </b>
-__Class user_Admin <br>
-__{ <br>
-Public function get_data($name,$data)
-{
-//some code here
-}
-}
-Variables name:
-•	Variable names should be concise and contain only lower-case letters and underscores.
-•	Loop iterators should short, preferably a single character.
-For example:
-$first_name
-$last_name
-For($i=0; $i<$max;$i++)
-Control Structures:
-•	The structure keyboards such as if, for, foreach, while, switch should be followed by a space as should parameter/argument lists and values.
-•	Braces should be places on a new line, and break should have the same tab as its case.
-For example:
-If($arg==true)
-{
-//do something here
-}
-Elseif($arg===null)
-{
-//do something else here
-}
-Else 
-{
-//catch all do something
-Here
-}
+Class user_Admin <br>
 
-For($i=0;$i<$max;$i++)
-{
-//loop here
-}
+Public function get_data($name,$data) <br>
+{<br>
+//some code here <br>
+} <br>
+} <br>
+Variables name: <br>
+•	Variable names should be concise and contain only lower-case letters and underscores.<br>
+•	Loop iterators should short, preferably a single character.<br>
+For example: <br>
+$first_name <br>
+$last_name <br>
+For($i=0; $i<$max;$i++) <br>
+Control Structures: <br>
+•	The structure keyboards such as if, for, foreach, while, switch should be followed by a space as should parameter/argument lists and values.<br>
+•	Braces should be places on a new line, and break should have the same tab as its case.<br>
+For example:<br>
+If($arg==true) <br>
+{<br>
+//do something here<br>
+}<br>
+Elseif($arg===null)<br>
+{<br>
+//do something else here <br>
+}<br>
+Else <br>
+{ <br>
+//catch all do something <br>
+Here <br>
+}<br>
 
-Switch($var)
-{
-Case ‘value1’:
-//do something here break;
+For($i=0;$i<$max;$i++) <br>
+{<br>
+//loop here<br>
+}<br>
 
-Default:
-//do something here
-Break;
+Switch($var)<br>
+{<br>
+Case ‘value1’:<br>
+//do something here break;<br>
+
+Default:<br>
+//do something here <br>
+Break; <br>
 
