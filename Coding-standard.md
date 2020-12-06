@@ -9,7 +9,7 @@
 ## <b>Closing PHP Tag:</b> <br>
 •Files containing only php code should always omit the closing PHP tag(?>).This prevents many of the elusive white screens of death. <br>
 ## <b>File Naming Conventions:</b> <br>
-•Al file names must be all lower case. No exceptions. <br>
+•All file names must be all lower case. No exceptions. <br>
 ## <b>Class name: <br> </b>
 •Class names should use underscores to separate words, and each word in the class name should begin with a capital letter. <br>
  <b> For example: <b><br>
