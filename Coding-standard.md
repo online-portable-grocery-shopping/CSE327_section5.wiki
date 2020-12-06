@@ -5,14 +5,14 @@
  ## Why coding standards? <br>
 •	Your peer programmers have to understand the code you produce. A coding standard acts as the blueprint for all the team to decipher the code. <br>
 •	Simplicity and clarity achieved by consistent coding saves you from common mistakes. <br>
- ## Guidelines for coding standards:
-<b>Closing PHP Tag:</b> <br>
+ #  Guidelines for coding standards:
+## <b>Closing PHP Tag:</b> <br>
 •Files containing only php code should always omit the closing PHP tag(?>).This prevents many of the elusive white screens of death. <br>
-<b>File Naming Conventions:</b> <br>
+## <b>File Naming Conventions:</b> <br>
 •Al file names must be all lower case. No exceptions. <br>
-<b>Class name: <br> </b>
+## <b>Class name: <br> </b>
 •Class names should use underscores to separate words, and each word in the class name should begin with a capital letter. <br>
-  For example: <br>
+ <b> For example: <b><br>
 Class User_customer <br>
 { <br>
 } <br>
@@ -27,17 +27,17 @@ Public function get_data($name,$data) <br>
 //some code here <br>
 } <br>
 } <br>
-Variables name: <br>
+## Variables name: <br>
 •	Variable names should be concise and contain only lower-case letters and underscores.<br>
 •	Loop iterators should short, preferably a single character.<br>
-For example: <br>
+<b>For example: <b><br>
 $first_name <br>
 $last_name <br>
 For($i=0; $i<$max;$i++) <br>
-Control Structures: <br>
+## Control Structures: <br>
 •	The structure keyboards such as if, for, foreach, while, switch should be followed by a space as should parameter/argument lists and values.<br>
 •	Braces should be places on a new line, and break should have the same tab as its case.<br>
-For example:<br>
+<b>For example:<br></b>
 If($arg==true) <br>
 {<br>
 //do something here<br>
