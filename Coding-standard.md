@@ -6,3 +6,63 @@
 •	Your peer programmers have to understand the code you produce. A coding standard acts as the blueprint for all the team to decipher the code. <br>
 •	Simplicity and clarity achieved by consistent coding saves you from common mistakes. <br>
  ## Guidelines for coding standards:
+****Closing PHP Tag: <br>
+•Files containing only php code should always omit the closing PHP tag(?>).This prevents many of the elusive white screens of death. <br>
+****File Naming Conventions: <br>
+•Al file names must be all lower case. No exceptions. <br>
+****Class name: <br>
+•Class names should use underscores to separate words, and each word in the class name should begin with a capital letter. <br>
+  ****For example: <br>
+__Class User_customer <br>
+__{ <br>
+__} <br>
+## Methods Name:
+•	like class names.method names should use underscores to separate words. <br>
+•	Method names should be all lower case. <br>
+****For example: <br>
+__Class user_Admin <br>
+__{ <br>
+Public function get_data($name,$data)
+{
+//some code here
+}
+}
+Variables name:
+•	Variable names should be concise and contain only lower-case letters and underscores.
+•	Loop iterators should short, preferably a single character.
+For example:
+$first_name
+$last_name
+For($i=0; $i<$max;$i++)
+Control Structures:
+•	The structure keyboards such as if, for, foreach, while, switch should be followed by a space as should parameter/argument lists and values.
+•	Braces should be places on a new line, and break should have the same tab as its case.
+For example:
+If($arg==true)
+{
+//do something here
+}
+Elseif($arg===null)
+{
+//do something else here
+}
+Else 
+{
+//catch all do something
+Here
+}
+
+For($i=0;$i<$max;$i++)
+{
+//loop here
+}
+
+Switch($var)
+{
+Case ‘value1’:
+//do something here break;
+
+Default:
+//do something here
+Break;
+
