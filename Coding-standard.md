@@ -8,6 +8,8 @@
  #  Guidelines for coding standards:
 ## <b>Closing PHP Tag:</b> <br>
 •Files containing only php code should always omit the closing PHP tag(?>).This prevents many of the elusive white screens of death. <br>
+## Comments 
+ For comments we will use  (/* */) format.<br>
 ## <b>File Naming Conventions:</b> <br>
 •All file names must be all lower case. No exceptions. <br>
 ## <b>Class name: <br> </b>
