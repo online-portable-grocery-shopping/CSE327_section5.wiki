@@ -1,1 +1,1 @@
-![database_schema_final](https://user-images.githubusercontent.com/48954339/101925359-f77e1f00-3bfb-11eb-92d7-546cd35643fd.png)
+![Database schema final](https://user-images.githubusercontent.com/48946327/101940657-04593d80-3c11-11eb-834a-30967d197a77.PNG)
