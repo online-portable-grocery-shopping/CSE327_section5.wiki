@@ -79,40 +79,40 @@
 2.	Unsuccessful: Due to server problem user can’t request. User can see an error message and system are asking for try again.<br>
 3.	Exception: Stay in the same page if possible.<br>
 
-**Title: Check personal Information **<br>
-**Actor:** User(Admin,Customer,Provider)<br>
-**Scenario:**<br>
+## Title: Check personal Information <br>
+### **Actor:** User(Admin,Customer,Provider)<br>
+### **Scenario:**<br>
 1.	User can get his/her personal information.<br>
 2.	Admin can also get own and other personal information.<br>
 3.	User have to logged into the system.<br>
-**Exception:**<br>
+### **Exception:**<br>
 3.	Too much user at a same time can cause server traffic.<br>
 4.	User Input error.<br>
-**Precondition:**<br>
+### **Precondition:**<br>
 1.	Users have devices that support internet service.<br>
 2.	Users have internet connection.<br>
 3.	Users are familiar with web browsing and can interact with website.<br>
 4.	User has to register on the system.<br>
 5.	User has to logged into the system for search similar medicine.<br>
-**Postcondition:**<br>
+### **Postcondition:**<br>
 1.	Successful: User can get personal information.<br>
 2.	Unsuccessful: Due to server problem user can see an error message and system will ask for try again.<br>
 3.	Exception : Stay in the same page if possible.<br>
-**Title: Registration Confirmation **<br>
-**Actor:** User(Admin)<br>
-**Scenario:**
+## **Title: Registration Confirmation **<br>
+### **Actor:** User(Admin)<br>
+### **Scenario:**
 1.	User have to get access to all registration request list.<br>
 2.	Then after verification user have to give access to new registered person through their id.<br>
 3.	User has to be logged into the system.<br>
-**Exception:**.<br>
+### **Exception:**.<br>
 1.	Too much user at a same time can cause server traffic.<br>
 2.	User Input error.<br>
-**Precondition:**<br>
+### **Precondition:**<br>
 1.	Users have devices that support internet service.<br>
 2.	Users have internet connection.<br>
 3.	Users are familiar with web browsing and can interact with website.<br>
 4.	User have to logged into the system for consult with doctor.<br>
-**Postcondition:**<br>
+### **Postcondition:**<br>
 1.	Successful: User can give access to new user successfully.<br>
 2.	Unsuccessful: Due to server. User can see an error message and system will ask for try again.<br>
 3.	Exception : Stay in the same page if possible.<br>
