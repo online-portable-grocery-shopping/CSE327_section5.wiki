@@ -116,3 +116,60 @@
 1.	Successful: User can give access to new user successfully.<br>
 2.	Unsuccessful: Due to server. User can see an error message and system will ask for try again.<br>
 3.	Exception : Stay in the same page if possible.<br>
+
+
+### **Title: Admin View ** <br> (Nur)
+### **Actor:** Admin <br>
+### **Scenario:**
+1. Users need to register with an email and password while setting up the website then log in with admin email and password..
+2. After log in, user can enter to the admin page
+3. User can view all provider's and customer's profile.
+4. User can view all product's price, orders, item's availability and all other necessary things for the system.
+### **Exception:**.<br>
+5. Too many server request can hang the server which is very tough to control.
+6. Too much user at a same time can cause server traffic.
+7. User Input error.
+### **Precondition:**.<br>
+8. Users have devices that support internet service.
+9. Users have internet connection.
+10. Users are familiar with web browsing and can interact with website.
+11. User has to log in to the system.
+### **Title: Check received Orders** <br>  (Nur)
+### **Actor: Admin, Customer, Provider <br>
+### **Scenario:**
+12. After log in to admin panel user has to check orders.
+13. User has to put his detail information during registration.
+14. So their detail information will be visible in admin panel
+15. Then user can check all the receive order in one place together.
+### **Exception:**.<br>
+16. Too many server request is not controllable for the server.
+17. Too much user at a same time can cause server traffic.
+18. User Input error.
+### **Precondition:**.<br>
+19. Users have devices that support internet service.
+20. Users have internet connection.
+21. Users are familiar with web browsing and can interact with website.
+22. User has register on the system.
+23. User have to logged into the system for request
+### **Postcondition:**.<br>
+24. Successful: User can order any product successfully and admin can follow up all the activity of provider & customer.
+25. Unsuccessful: Due to server problem customer can’t order and admin can't check the orders as well. User can see an error message and system are asking for try again.
+### ** Exception : **.<br>
+26.Stay in the same page if possible.
+### **Title: Payment** <br> (Nur)
+### **Actor: Admin, Customer, Provider <br>
+### ** Scenario:**
+27. Provider and admin can view all order request according to customers need.
+28. User can accept order request.
+29. Then they can contact with their clients for completing payment.
+### **Exception:**.<br>
+30. Too many server request is not controllable for the server.
+31. Too much user at a same time can cause server traffic.
+### **Precondition:**.<br>
+32. Provider and seller have to register to the system
+33. Admin has to logged into their account to receive the request.
+34. Admin has to accept the request, able to contact to the provider.
+### **Postcondition:**.<br>
+35. Successful: Admin can get the order request and provide it successfully.
+36. Unsuccessful: Admin can’t get the request for server problem . User can see an error message and ask for try again.
+37. Exception : Stay in the same page if possible.
