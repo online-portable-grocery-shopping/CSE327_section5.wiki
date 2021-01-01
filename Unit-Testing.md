@@ -11,7 +11,7 @@ PHPUnit is a framework independent library for unit testing PHP. Unit testing is
 3.In the System variables section scroll down and select the line where the Variable column value is Path. Click on Edit.<br>
 4.Now add (append at the end) ;C:\bin at the end.
 ## Step III: Download phpunit phar file to C:\bin folder.
-1.If you are PHP 7 then download the phar file from [phar file](https:// phar.phpunit.de/phpunit-6.2.phar). Else if you are using PHP 5.6 then download the phar file from [phar file](https:// phar.phpunit.de/phpunit-5.7.phar.)
+1.If you are PHP 7 then download the phar file from [phar file](https:// phar.phpunit.de/phpunit-6.2.phar). Else if you are using PHP 5.6 then download the phar file from [phar file](https:// phar.phpunit.de/phpunit-5.7.phar.) <br>
 2.Once downloaded rename the file to phpunit.phar and move it to C:\bin folder.
 ## Step IV: Create a batch script phpunit.cmd
 1.Open command prompt. Type cd C:\bin and hit enter. <br>
