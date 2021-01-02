@@ -55,12 +55,7 @@ Complete Coding for each function.
     <td>FM</td>
     <td>03-01-2021</td>
   </tr>
-  <tr>
-  <tr>
-    <td>Coding for ‘log out‘ function</td>
-    <td>SM</td>
-    <td>03-01-2021</td>
-  </tr>
+  
   <tr>
     <td>Coding for ‘Order done admin ‘ function</td>
     <td>NR</td>
