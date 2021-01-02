@@ -9,3 +9,136 @@
 Unit testing tool “PhpUnit” is selected for the project.
 ## Actions
 Complete Coding for each function.
+<!DOCTYPE html>
+<html>
+<body>
+<table>
+  <tr>
+    <th>Actions</th>
+    <th>Allocated Team Members</th>
+    <th>Deadline</th>
+  </tr>
+  <tr>
+    <td>Coding for ‘Admin info ‘ function</td>
+    <td>NR</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+  <tr>
+    <td>Coding for ‘After login admin‘ function</td>
+    <td>NR</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+    <td>Coding for ‘After login Customer ‘ function</td>
+    <td>FM</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+    <td>Coding for ‘After login Provider ‘ function</td>
+    <td>SM</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+  <tr>
+    <td>Coding for ‘Customer info ‘ function</td>
+    <td>FM</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+    <td>Coding for ‘Customer received order ‘ function</td>
+    <td>FM</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+    <td>Coding for ‘Customer running order ‘ function</td>
+    <td>FM</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+  <tr>
+    <td>Coding for ‘log out‘ function</td>
+    <td>SM</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+    <td>Coding for ‘Order done admin ‘ function</td>
+    <td>NR</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+    <td>Coding for ‘ Order done provider‘ function</td>
+    <td>SM</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+  <tr>
+    <td>Coding for ‘Order respect admin ‘ function</td>
+    <td>NR</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+    <td>Coding for ‘Order request provider‘ function</td>
+    <td>NR</td>
+    <td>03-01-2021</td>
+  </tr>
+
+
+  <tr>
+    <td>Coding for ‘Press Order Customer ‘ function</td>
+    <td>FM</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+  <tr>
+    <td>Coding for ‘Provider info‘ function</td>
+    <td>SM</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+    <td>Coding for ‘reg request accepted ‘ function</td>
+    <td>SM</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+    <td>Coding for ‘Reg request admin ‘ function</td>
+    <td>NR</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+  <tr>
+    <td>Coding for ‘Search Near shop ‘ function</td>
+    <td>FM</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+    <td>Coding for ‘SignUp page customer ‘ function</td>
+    <td>FM</td>
+    <td>03-01-2021</td>
+  </tr>
+
+  <tr>
+    <td>Coding for ‘Sign up Provider ‘ function</td>
+    <td>SM</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+  <tr>
+    <td>Coding for ‘Update info Customer‘ function</td>
+    <td>FM</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+    <td>Coding for ‘Update info Provider ‘ function</td>
+    <td>SM</td>
+    <td>03-01-2021</td>
+  </tr>
+  <tr>
+    <td>Coding for ‘User info seeing by Providor ‘ function</td>
+    <td>NR</td>
+    <td>03-01-2021</td>
+  </tr>
+</table>
+</body>
+</html>
+
