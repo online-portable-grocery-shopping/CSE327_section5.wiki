@@ -1,5 +1,5 @@
 # Meeting Agenda_3
-Date/Location: 02-jan-2021,Google meet
+Date/Location: 30-jan-2021,Google meet
 ## Information Updates/Reminders
 The next two weeks, we are going to work on building our project 'online grocery shopping' which is a web based project.
 ## Decisions Needed
