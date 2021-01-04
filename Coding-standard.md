@@ -28,16 +28,15 @@ $x = ($a + $b) * $c / $d + foo();<br>
 ## <b>File Naming Conventions:</b> <br>
 •All file names must be all lower case. No exceptions. <br>
 ## <b>Class name: <br> </b>
-•Class names should use underscores to separate words, and each word in the class name should begin with a capital letter. <br>
+•Class names should not have underscores to separate words, and each word in the class name should begin with a capital letter. <br>
  <b> For example: <b><br>
-Class User_customer <br>
+Class UserCustomer <br>
 { <br>
 } <br>
 ## Methods Name:
-•	like class names.method names should use underscores to separate words. <br>
-•	Method names should be all lower case. <br>
+•	Method should have underscores to separate words, and first word in the method name should begin with a capital letter and second word should begin with a lower letter. <br>
 <b>For example: <br> </b>
-Class user_Admin <br>
+Class UserAdmin <br>
 
 Public function get_data($name,$data) <br>
 {<br>
@@ -45,11 +44,11 @@ Public function get_data($name,$data) <br>
 } <br>
 } <br>
 ## Variables name: <br>
-•	Variable names should be concise and contain only lower-case letters and underscores.<br>
+•	Variable names should be concise and contain only Upper-case letters of first word and underscores between two word .<br>
 •	Loop iterators should short, preferably a single character.<br>
 <b>For example: <b><br>
-$first_name <br>
-$last_name <br>
+$First_name <br>
+$Last_name <br>
 For($i=0; $i<$max;$i++) <br>
 ## Control Structures: <br>
 •	The structure keyboards such as if, for, foreach, while, switch should be followed by a space as should parameter/argument lists and values.<br>
