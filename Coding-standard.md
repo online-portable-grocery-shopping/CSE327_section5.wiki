@@ -34,24 +34,24 @@ Class UserCustomer <br>
 { <br>
 } <br>
 ## Methods Name:
-•	Method should have underscores to separate words, and first word in the method name should begin with a capital letter and second word should begin with a lower letter. <br>
+•Method should have underscores to separate words, and all letter will be a higher letter. <br>
 <b>For example: <br> </b>
 Class UserAdmin <br>
 
-Public function get_data($name,$data) <br>
+Public function GET_DATA($name,$data) <br>
 {<br>
 //some code here <br>
 } <br>
 } <br>
 ## Variables name: <br>
-•	Variable names should be concise and contain only Upper-case letters of first word and underscores between two word .<br>
+•	Variable names should be concise and contain only lower-case letters and underscores between two word .<br>
 •	Loop iterators should short, preferably a single character.<br>
 <b>For example: <b><br>
-$First_name <br>
+$first_name <br>
 $Last_name <br>
 For($i=0; $i<$max;$i++) <br>
 ## Control Structures: <br>
-•	The structure keyboards such as if, for, foreach, while, switch should be followed by a space as should parameter/argument lists and values.<br>
+•	The structure keyboards such as if, for, for each, while, switch should be followed by a space as should parameter/argument lists and values.<br>
 •	Braces should be places on a new line, and break should have the same tab as its case.<br>
 <b>For example:<br></b>
 If($arg==true) <br>
