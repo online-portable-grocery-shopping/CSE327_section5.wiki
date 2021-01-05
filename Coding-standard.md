@@ -10,7 +10,7 @@
 •Files containing only php code should always omit the closing PHP tag(?>).This prevents many of the elusive white screens of death. <br>
 ## Comments 
  For documentation comments we will use  (/* */) format.<br>
-Otherwise comment will be given by /*....*/
+Otherwise comment will be given by /* ....*/<br>
 ## Indentation
 we will use 4 spaces and won't use any tab because different computers use different setting for tab.<br>
 **Example:**<br>
