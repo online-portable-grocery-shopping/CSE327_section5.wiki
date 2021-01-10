@@ -5,6 +5,7 @@
 https://www.youtube.com/watch?v=X-DHaQLrBi8&fbclid=IwAR0S_prR2RzXiWpoeBvghwjh7tJnDkMIi1RIOtVfN5b5QPYuz36yaxULzBg <br>
 2. Then install PHP on Ubuntu. So here is the installation link of Php on Ubutu.<br>
 https://www.youtube.com/watch?v=xAU3Tb7mm80<br>
+Then run the command "php --version" to ensure the php is installed.
 3. On Ubuntu command prompt go to the project directory and follow the installing Phpdocumentor part by phar on this link .
 https://docs.phpdoc.org/3.0/guide/getting-started/installing.html<br>
 After downloading the phar file on the directory, run the command on the project directory through Ubuntu cmd.The command is ( $ php phpDocumentor.phar -d . -t docs/api )
