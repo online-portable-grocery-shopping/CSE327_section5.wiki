@@ -14,7 +14,9 @@ After downloading the phar file on the directory, run the command on the project
 ## Source Code for documentation with comments
 ![documentation commenting sample 3](https://user-images.githubusercontent.com/48946327/104615111-19633980-56b3-11eb-8076-d7f26750c8a1.PNG)
 <br> 
-## Documentation  HTML format(Sample)
+## Documentation HTML format(Sample)
+![documentation sample 2](https://user-images.githubusercontent.com/48946327/104615670-a73f2480-56b3-11eb-8a62-c15084bbfd74.PNG) <br>
+
 
 
 
