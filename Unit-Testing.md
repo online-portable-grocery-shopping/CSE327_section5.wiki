@@ -13,5 +13,6 @@ For more https://zoomadmin.com/HowToInstall/UbuntuPackage/phpunit <br>
 3. After that run command to know the phpunit version from installation confirmation "$ phpunit --version" <br>
 4.Go to the test file directory and run the test file by the command : "$ phpunit --verbose test.php" where test denotes the file name. Then you will get the function testing output which defines if the function works correctly or not. 
 
-## Unit Testing Result
+## Unit Testing Sample 
+![testing sample](https://user-images.githubusercontent.com/48946327/104614836-d1441700-56b2-11eb-98a8-7ea2f1bbeb23.PNG) <br>
 
