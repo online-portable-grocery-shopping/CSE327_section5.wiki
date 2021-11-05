@@ -1,4 +1,4 @@
-## Software Requirements Specification 
+##  Software Requirements Specification 
 ## for  
 ##   Portable Online Grocery shop <br>
   Prepared by <br>
